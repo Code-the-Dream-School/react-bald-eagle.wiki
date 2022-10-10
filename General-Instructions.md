@@ -82,8 +82,7 @@ Click on the green Get Started button for the type of issue you're reporting
 There are currently 2 types of issues you can report: functional (like a typo or a broken link) or curriculum (like an unclear instruction or reference to an old version)
 ![image](https://user-images.githubusercontent.com/46582241/194786548-6be4e753-360d-40b1-a49a-931143df1e51.png)
 
-Provide answers to the questions already in place
-Be sure to scroll down!
+Provide answers to the questions already in place... **Be sure to scroll down!**
 ![image](https://user-images.githubusercontent.com/46582241/194787038-56c75e7e-5f03-49d6-9689-cfe3fff64500.png)
 
 When you're done, click the green Submit new issue button
