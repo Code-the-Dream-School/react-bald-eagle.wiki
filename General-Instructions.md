@@ -70,7 +70,7 @@ Create a pull request and submit:
 
 [View instructions](https://github.com/Code-the-Dream-School/common-instructions/blob/main/common/how-to-pull-request-sq2-link.md)
 
-##Have an Issue?
+## Have an Issue?
 
 We've created issue templates in the event you find problems in this repository.  To report an issue, please go to the Issues tab
 ![image](https://user-images.githubusercontent.com/46582241/194786470-21a244e3-178e-4f80-8665-6e41c478a2cc.png)
