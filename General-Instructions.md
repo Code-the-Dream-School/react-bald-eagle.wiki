@@ -69,3 +69,24 @@ Check the log to make sure your commit has been published:
 Create a pull request and submit:
 
 [View instructions](https://github.com/Code-the-Dream-School/common-instructions/blob/main/common/how-to-pull-request-sq2-link.md)
+
+##Have an Issue?
+
+We've created issue templates in the event you find problems in this repository.  To report an issue, please go to the Issues tab
+![image](https://user-images.githubusercontent.com/46582241/194786470-21a244e3-178e-4f80-8665-6e41c478a2cc.png)
+
+Then click on the green New Issue button
+![image](https://user-images.githubusercontent.com/46582241/194786487-34be07a5-5060-4a02-a0e6-3f8d4f793ceb.png)
+
+Click on the green Get Started button for the type of issue you're reporting
+There are currently 2 types of issues you can report: functional (like a typo or a broken link) or curriculum (like an unclear instruction or reference to an old version)
+![image](https://user-images.githubusercontent.com/46582241/194786548-6be4e753-360d-40b1-a49a-931143df1e51.png)
+
+Provide answers to the questions already in place
+Be sure to scroll down!
+![image](https://user-images.githubusercontent.com/46582241/194787038-56c75e7e-5f03-49d6-9689-cfe3fff64500.png)
+
+When you're done, click the green Submit new issue button
+![image](https://user-images.githubusercontent.com/46582241/194787112-afe6fa57-9d2a-4827-82a4-d413f68dadc2.png)
+
+Done!
