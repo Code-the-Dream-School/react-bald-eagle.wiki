@@ -8,6 +8,10 @@ This lesson will teach you the following:
 
 ## Instructions
 
+### Overview
+
+This first lesson is an introduction to React. We are going to be setting up our development environment, learning what React components and JSX are and then finally creating a list component. 
+
 ### Project Setup
 
 In your terminal, use the `create-react-app` script to generate a new React project:
