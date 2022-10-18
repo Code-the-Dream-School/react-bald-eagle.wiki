@@ -72,7 +72,7 @@ Create a pull request and submit:
 
 ## Have an Issue?
 
-We've created issue templates in the event you find problems in this repository.  To report an issue, please go to the Issues tab
+We've created issue templates in the event you find problems in this repository.  To report an issue, please go to the **[Issues tab](https://github.com/Code-the-Dream-School/react-bald-eagle/issues)**
 ![image](https://user-images.githubusercontent.com/46582241/194786470-21a244e3-178e-4f80-8665-6e41c478a2cc.png)
 
 Then click on the green New Issue button
