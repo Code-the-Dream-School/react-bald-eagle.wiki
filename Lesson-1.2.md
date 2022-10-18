@@ -46,7 +46,7 @@ Components that are rendered inside other components are called children, and th
 
 The HTML elements you define in your JSX of a component are actually built-in React components. React’s built-in HTML element components have the same name as elements from HTML5. Using them in your React app causes the equivalent HTML element to be rendered. 
 
-
+### Now put this into action...
 ### Move List into New "Todo List" Component
 
 - [ ] Inside `/src` directory, create a new file called `TodoList.js`
