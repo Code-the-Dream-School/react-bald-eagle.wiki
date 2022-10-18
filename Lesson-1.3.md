@@ -7,6 +7,34 @@ This lesson will teach you the following:
 
 ## Instructions
 
+### Overview
+In HTML, attributes define the properties of the element. Because JSX is an XML markup language, JSX elements can have attributes too. Attributes that you write in JSX elements are passed to the component represented by the element as properties, or props for short. 
+
+So props are the arguments that you pass into a component from a parent component. With JSX, the attributes that you write become properties inside the props object of the resulting component instance. 
+
+ - Prop’s value can be any type of JavaScript data or expression
+ - Props are read-only
+
+Once data has been passed to a component using props that data is treated as immutable. This means that although a component receives props, once those props are values inside the component, the component cannot change them. 
+
+Each time a JavaScript function is run, the variables inside it are initialized. Because functional components are merely JavaScript functions, it’s not possible for them to have persistent local variables.
+
+If all you want to do is render a static component that never changes, all you need is props. However, the real value of React is in how it enables interactive web applications and manages updates to components in response to user input. 
+
+The reason for this is that React only re-renders components in response to state changes. Props are the mechanism for updating components according to state changes.
+
+React uses hooks for functional components giving them additional functionality. The hook that allows you to persist data is useState. 
+
+`import {useState} from ‘react’`
+
+The useState hook accepts an initial value and returns an array containing a stateful variable and a function (setter function)  for updating the stateful variable. The setter function needs to be used to update state because it will trigger a re-render the component tree the state variable is defined within.
+
+```
+// [state variable, setter function] = initial value
+const [todos, setTodos] = useState({name: “do homework”}];
+```
+
+### Now put this into action...
 ### Move List Item into New "Todo List Item" Component
 
 - [ ] Inside `/src` directory, create a new file called `TodoListItem.js`
