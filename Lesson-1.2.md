@@ -14,11 +14,11 @@ React uses JSX elements to represent custom components. If you create a componen
 
 The rules of JSX are:
 
-All elements must be closed
-Attributes that are strings must have quotes around them
-HTML elements in JSX must be lowercase
-Attributes are written in camelCase
-Reserved words such as class and for must be written as className and htmlFor
+ - All elements must be closed
+ - Attributes that are strings must have quotes around them
+ - HTML elements in JSX must be lowercase
+ - Attributes are written in camelCase
+ - Reserved words such as class and for must be written as className and htmlFor
 
 When you want to include JavaScript variables or a piece of JavaScript in your JSX, you need to use curly braces around it. 
 
