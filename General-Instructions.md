@@ -16,7 +16,7 @@ git clone <url>
 5. Navigate to the directory you just cloned in your terminal:
 
 ```
-cd ctd-react-albatross
+cd react-bald-eagle
 ```
 
 ## Before each Lesson
