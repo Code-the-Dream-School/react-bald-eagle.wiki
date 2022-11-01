@@ -6,6 +6,24 @@ This lesson will teach you the following:
 
 ## Instructions
 
+### Overview
+Hooks are functions that are part of the React library which give you access to features of React that were previously only available by extending React.Component class. These features included state and lifecycle as well as refs and caching of function results. 
+
+Rules of Hooks:
+* Hooks can only be used in functional components.
+* Hooks must be called at the top level of your function component, not inside a conditional or loop statement.
+
+The term “side effect” is not a React term. In computer science, a side effect is a result of an impure function. A pure function is one whose return value is always the same when given the same arguments.  Anything a function does that has an effect outside of the function other than producing a return value is a **side effect**.
+
+Common side effects:
+* Modifying global variables
+* Making a network request
+* Changing the DOM
+* Writing to a database
+* Modifying an argument
+
+
+### Now put this into action...
 ### Save Todo List in Storage
 
 So far you've built a todo list that allows you to add as many new items as you want, but what happens when you refresh the page? The list disappears!
