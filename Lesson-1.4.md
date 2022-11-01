@@ -7,7 +7,7 @@ This lesson will teach you the following:
 ## Instructions
 
 ### Overview
-React has one-way data flow (i.e. unidirectional data flow) which means data will flow down from the parent component to the child components. There is a saying “React data flows down, and events flow up”.
+React has **one-way** data flow (i.e. unidirectional data flow) which means data will flow down from the parent component to the child components. There is a saying “React data flows down, and events flow up”.
 
 Unidirectional data flow means that you send data from parent to child with props and you update data from child to parent with events.  Other libraries such as Angular or Vue have two-way data flow (bidirectional data flow).
 
@@ -15,20 +15,20 @@ When you update the state, it may not immediately update your stateful variables
 
 The asynchronous nature of updating state can be a cause of bugs or unexpected behavior in a React app. The problem occurs that if you try to use the stateful variable immediately after you update it you may not get the most current state value. 
 
-If your state change is dependent on the current state, you can alleviate this issue by passing a function to your state setter function, rather than that a value or variable.
+If your state change is **dependent on the current state**, you can alleviate this issue by passing a function to your state setter function, rather than that a value or variable.
  
-setCounter((prevCount) => {return prevCount+1});
+`setCounter((prevCount) => {return prevCount+1});`
 
-When you pass a function to the setter function (setCounter), that function will receive the current state of the stateful variable (prevCount). The function that you pass to the setter function is called an updater function. The updater function is guaranteed to get the latest state value as a parameter.
+When you pass a function to the setter function (setCounter), that function will receive the **current state** of the stateful variable (prevCount). The function that you pass to the setter function is called an **updater function**. The updater function is guaranteed to get the latest state value as a parameter.
 
-If your stateful variable contains an object or array, you can replace the value by passing in a new object or array. But, if your new state depends on the old state, you’ll need to make a copy of the existing array or object, modify it, and then pass the copy of the array or object into the setter function.
+If your stateful variable contains an object or array, you can replace the value by passing in a new object or array. But, if your new state depends on the old state, you’ll need to make a copy of the existing array or object, modify it, and then pass the copy of the array or object into the **setter function**.
 
-Having a lot of components that each independently maintains their own state can increase the complexity of your app. To turn stateful components into stateless components, React developers use a technique called “lifting state up”.  
+Having a lot of components that each independently maintains their own state can increase the complexity of your app. To turn stateful components into **stateless components**, React developers use a technique called “lifting state up”.  
 
 This means that, instead of a component controlling its own state, you can have a component at a higher level in the hierarchy store the state. This state can then be passed down as props to the components that need it. This is very commonly done when sibling components need to share the same state as well.
 Lifting state up gives you the benefit of having fewer components that can cause your user interface to change, it makes your components more easily reusable, and makes your app easier to test.
 
-
+### Now put this into action...
 ### Move Todo List into State
 
 - [ ] Open `/src/App.js`
