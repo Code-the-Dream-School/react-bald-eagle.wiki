@@ -44,7 +44,7 @@ With those components and their composition, we can implement as complicated UI 
 Compoments can accept a special prop called _children_, for which React has it’s own syntax.
 
 ```
-const Button = ({ **children**, onClick }) => <button 
+const Button = ({ children, onClick }) => <button 
 onClick={onClick}>{children}</button>;
 ```
 
