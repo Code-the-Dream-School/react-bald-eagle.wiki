@@ -18,10 +18,7 @@ For example:
 
 A Button component that accepts title and onClick properties and renders a button tag:
 
-```
-const Button = ({ title, onClick }) => <button 
-onClick={onClick}>{title}</button>;
-```
+`const Button = ({ title, onClick }) => <button onClick={onClick}>{title}</button>;`
 
 Any component can render other components - that’s **composition**. 
 
@@ -43,10 +40,7 @@ With those components and their composition, we can implement as complicated UI 
 
 Compoments can accept a special prop called _children_, for which React has it’s own syntax.
 
-```
-const Button = ({ children, onClick }) => <button 
-onClick={onClick}>{children}</button>;
-```
+`const Button = ({ children, onClick }) => <button onClick={onClick}>{children}</button>;`
 
 The children syntax is special and looks like normal HTML tags.  
 Anything can go into children. 
