@@ -7,6 +7,68 @@ This lesson will teach you the following:
 
 ## Instructions
 
+### Overview
+Design patterns are solution blueprints to common software development problems. In React, they are methods to solve common problems experienced by React developers.
+
+Component composition is a type of design pattern (or concept) that can be used to break a complex component down to smaller components, and then composing those smaller components to structure and build your application.
+
+This technique prevents us from building too many similar components containing duplicate code and allows us to build fewer components that can be reused anywhere in an application. Thus making them easier to understand and maintain for your team.
+
+For example:
+
+A Button component that accepts title and onClick properties and renders a button tag:
+
+```
+const Button = ({ title, onClick }) => <button 
+onClick={onClick}>{title}</button>;
+```
+
+Any component can render other components - that’s **composition**. 
+
+A Navigation component can then render that Button - that composes other components:
+
+```
+const Navigation = () => {
+  return (
+    <>
+     <Button title="Create" onClick={onClickHandler} />
+      ... // some other navigation code
+    </>
+  );
+};
+```
+With those components and their composition, we can implement as complicated UI as we want
+
+**Container Components**
+
+Compoments can accept a special prop called _children_, for which React has it’s own syntax.
+
+```
+const Button = ({ **children**, onClick }) => <button 
+onClick={onClick}>{children}</button>;
+```
+
+The children syntax is special and looks like normal HTML tags.  
+Anything can go into children. 
+
+```
+const Navigation = () => {
+  return (
+    <>
+      <Button onClick={onClickHandler}>
+        <Icon />
+        <span>Create</span>
+      </Button>
+      ...
+      // some other navigation code
+    </>
+  )
+}
+```
+Navigation controls what goes into children, from Button’s perspective it just renders whatever the consumer wants.
+
+
+### Now put this into action...
 ### Create Reusable Input with Label Component
 
 - [ ] Inside `/src` directory, create a new file called `InputWithLabel.js`
