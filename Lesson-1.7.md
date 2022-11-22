@@ -35,14 +35,14 @@ setTimeout(function () {
 ```
 
 
-**What is an API?**
+#### **What is an API?**
 
 API stands for Application Programming Interface. It is code that allows you to “talk” to other programs through the code you write. Other programs in this case refers to code that others have written.
 
 For example, the code above using _document.querySelector_ that lets you select an element is one small part of the DOM API. 
 
 
-**Ajax vs Asynchronous JavaScript**
+#### **Ajax vs Asynchronous JavaScript**
 
 AJAX (or Ajax) means Asynchronous JavaScript and XML. When people say AJAX, they normally refer to the process of fetching a resource.
 
@@ -52,7 +52,7 @@ AJAX (or Ajax) means Asynchronous JavaScript and XML. When people say AJAX, they
 The term AJAX was used in the past because the responses will come back in an XML form. The term AJAX is outdated since we don’t use XML anymore, we use JSON now.
 
 
-**JSON**
+#### **JSON**
 
 JSON stands for JavaScript Object Notation.
 
@@ -70,7 +70,7 @@ We use JSON as the main format to pass information between browsers and servers 
 ```
 
 
-**Fetching Resources**
+#### **Fetching Resources**
 
 There are two ways to fetch resources.
 
@@ -80,7 +80,7 @@ There are two ways to fetch resources.
 Both XHR and Fetch are well supported on all browsers. The major difference is that XHR uses callbacks while Fetch uses Promises. Fetch is the standard practice today in fetching resources on the web.
 
 
-**The Fetch API**
+#### **The Fetch API**
 
 The Fetch API is a newer method that lets you perform Ajax.
 
@@ -107,7 +107,7 @@ fetch('https://link-to-resource')
 ```
 
 
-**Understanding Promises**
+#### **Understanding Promises**
 
 A JavaScript Promise is an if-else statement for the future. We don’t know whether the statement will flow into if or else until the future arrives. So promises have three states:
 
@@ -142,7 +142,7 @@ All promises have a finally method. This method will be called after all then an
 `promise.then(/*…*/).catch(/*…*/).finally(/*…*/)`
 
 
-**Async/Await**
+#### **Async/Await**
 
 The purpose of async / await is to make complicated asynchronous code easier to understand. It does this by making asynchronous code look synchronous.
 
