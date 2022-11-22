@@ -34,11 +34,13 @@ setTimeout(function () {
 }, 1000)
 ```
 
+
 **What is an API?**
 
 API stands for Application Programming Interface. It is code that allows you to “talk” to other programs through the code you write. Other programs in this case refers to code that others have written.
 
 For example, the code above using _document.querySelector_ that lets you select an element is one small part of the DOM API. 
+
 
 **Ajax vs Asynchronous JavaScript**
 
@@ -48,6 +50,7 @@ AJAX (or Ajax) means Asynchronous JavaScript and XML. When people say AJAX, they
 2. Wait for a response to come back
 
 The term AJAX was used in the past because the responses will come back in an XML form. The term AJAX is outdated since we don’t use XML anymore, we use JSON now.
+
 
 **JSON**
 
@@ -66,6 +69,7 @@ We use JSON as the main format to pass information between browsers and servers 
 }
 ```
 
+
 **Fetching Resources**
 
 There are two ways to fetch resources.
@@ -74,6 +78,7 @@ There are two ways to fetch resources.
 2. Using the Fetch API
 
 Both XHR and Fetch are well supported on all browsers. The major difference is that XHR uses callbacks while Fetch uses Promises. Fetch is the standard practice today in fetching resources on the web.
+
 
 **The Fetch API**
 
@@ -100,6 +105,7 @@ fetch('https://link-to-resource')
   .then(response => response.json())
   .then(data => console.log(data))
 ```
+
 
 **Understanding Promises**
 
@@ -134,6 +140,7 @@ promise
 All promises have a finally method. This method will be called after all then and catch calls. It is optional and not always needed and mainly used for cleanup.
 
 `promise.then(/*…*/).catch(/*…*/).finally(/*…*/)`
+
 
 **Async/Await**
 
