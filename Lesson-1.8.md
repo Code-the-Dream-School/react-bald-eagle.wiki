@@ -81,9 +81,9 @@ After retrieving the data it can them be used in local state of whichever compon
 > try {
 >
 >   const response = await
->      fetch(/`https://api.airtable.com/v0/{API key}/`, {
+>      fetch(\`https://api.airtable.com/v0/{API key}\`, {
 >          headers: {
->            /'Authorization': `Bearer ${API_KEY}/`
+>            \'Authorization': `Bearer ${API_KEY}\`
 >         }
 >      });
 >
