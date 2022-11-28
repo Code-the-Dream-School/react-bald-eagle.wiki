@@ -77,30 +77,30 @@ After retrieving the data it can them be used in local state of whichever compon
 #### Reading (CRUD)
 
 > const loadTodos = async() => {
-
+>
 > try {
-
+>
 >   const response = await
 >      fetch(`https://api.airtable.com/v0/{API key}`, {
 >          headers: {
 >            'Authorization': `Bearer ${API_KEY}`
 >         }
 >      });
-
+>
 >      if (!response.ok) {
 >        const message = `Error: ${response.status}`;
 >        throw new Error(message); 
 >      }
-
+>
 >      const todosFromAPI = await response.json();
-
+>
 >      const todos = todosFromAPI.records.map((todo) => {
-
+>
 >         const newTodo =  {
 >             id: todo**.id**,
 >             name: todo**.fields.name**
 >         }
-
+>
 >         return newTodo
 >                
 >     });
@@ -116,15 +116,15 @@ After retrieving the data it can them be used in local state of whichever compon
 With creating using a POST method, the Airtable API requires new record(s) to be wrapped in an object within a fields property. The data sent to the Airtable API will be sent in the **body** of the response.
 
 > const postTodo = async (todo) => {
-
+>
 >   try {
-
+>
 >      const airtableData = {
 >         **fields:** {
 >            name: todo
 >         }
 >      }
-
+>
 >      const response = await 
 >         fetch(`https://api.airtable.com/v0/{API key}/todos`, 
 >         {
@@ -135,18 +135,18 @@ With creating using a POST method, the Airtable API requires new record(s) to be
 >            },
 >            body: JSON.stringify(airtableData)
 >     });
-
+>
 >     if (!response.ok) {
 >       const message = `Error has ocurred:
 >                        ${response.status}`;
 >       throw new Error(message);
 >     }
-
+>
 >     const dataResponse = await response.json();
 >     return dataResponse;
-
+>
 >   } catch (error) {
-
+>
 >         console.log(error.message);
 >         return null;
 >   }
