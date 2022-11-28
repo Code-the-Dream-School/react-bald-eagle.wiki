@@ -76,40 +76,40 @@ After retrieving the data it can them be used in local state of whichever compon
 
 #### Reading (CRUD)
 
-> const loadTodos = async() => {
->
-> try {
->
->   const response = await
->      fetch(\`https://api.airtable.com/v0/{API key}\`, {
->          headers: {
->            \'Authorization': `Bearer ${API_KEY}\`
->         }
->      });
->
->      if (!response.ok) {
->        const message = `Error: ${response.status}`;
->        throw new Error(message); 
->      }
->
->      const todosFromAPI = await response.json();
->
->      const todos = todosFromAPI.records.map((todo) => {
->
->         const newTodo =  {
->             id: todo **.id**,
->             name: todo **.fields.name**
->         }
->
->         return newTodo
->                
->     });
->        
->        setTodos(todos);
->       
->     } catch (error) {
->         console.log(error.message)
->     }
+ const loadTodos = async() => {
+
+   try {
+
+   const response = await
+      fetch(\`https://api.airtable.com/v0/{API key}\`, {
+          headers: {
+            \'Authorization': `Bearer ${API_KEY}\`
+         }
+      });
+
+      if (!response.ok) {
+        const message = `Error: ${response.status}`;
+        throw new Error(message); 
+      }
+
+      const todosFromAPI = await response.json();
+
+      const todos = todosFromAPI.records.map((todo) => {
+
+         const newTodo =  {
+             id: todo **.id**,
+             name: todo **.fields.name**
+         }
+
+         return newTodo
+                
+     });
+        
+        setTodos(todos);
+     
+     } catch (error) {
+         console.log(error.message)
+     }
 
 #### Creating (CRUD)
 
