@@ -97,8 +97,8 @@ After retrieving the data it can them be used in local state of whichever compon
 >      const todos = todosFromAPI.records.map((todo) => {
 >
 >         const newTodo =  {
->             id: todo**.id**,
->             name: todo**.fields.name**
+>             id: todo **.id**,
+>             name: todo **.fields.name**
 >         }
 >
 >         return newTodo
