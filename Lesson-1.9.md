@@ -1,9 +1,23 @@
-     🏗️ Work in Progress...
-
 This lesson will teach you the following:
 * React Router
 
 ## Instructions
+### Overview
+When the web started, most websites consisted of a collection of HTML pages that users could navigate through by requesting and opening separate files. The location of the current file or resource was listed in the browser’s location bar. 
+
+In a single-page-app (SPA), all of these features become problematic. 
+
+Remember, in a single-page app, everything is happening on the same page. JavaScript is loading information and changing the UI. Features like browser history, bookmarks, and forward and back buttons will not work without a routing solution. 
+
+Routing is the process of defining endpoints for your client’s requests. 
+
+React doesn’t come with a standard router library. A popular routing library called React Router is commonly used. The React Router has been adopted by the community as a popular routing solution for React apps.
+
+The router will allow you to set up routes for each section of the website. Each route is an endpoint that can be entered into the browser’s location bar. When a route is requested, we can render the appropriate content.
+
+The React Router [documentation site](https://reactrouter.com/en/main/start/tutorial) is your best starting point.
+
+### Now put this into action...
 ### Install React Router
 > If you're using NPM, run `npm install react-router-dom` instead
 
