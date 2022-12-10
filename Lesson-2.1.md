@@ -116,7 +116,7 @@ This works because using an arrow function automatically binds ‘this’ to the
 [FreeCodeCamp - Why We Need to Bind Event Handlers in Class Components in React](https://www.freecodecamp.org/news/this-is-why-we-need-to-bind-event-handlers-in-class-components-in-react-f7ea1a6f93eb/)
 
 ## Now put this into action...
-## Fork the repository
+### Fork the repository
 The first step is to fork the source repository in GitHub and then clone your forked repository to your local development system. There are instructions for forking a repository in GitHub here: https://docs.github.com/en/get-started/quickstart/fork-a-repo
 
 The repository to fork is: https://github.com/Code-the-Dream-School/ctd-react-numberGuessingAssignment
@@ -128,14 +128,14 @@ Once you have forked it and cloned locally make sure that the application runs b
      yarn install
      yarn start
 
-## Familiarize yourself with the code
+### Familiarize yourself with the code
 In the current version of the application there is a mix of class components and stateless function components. Take some time to look over the structure of the application so that you understand how it is constructed.
 
 The class components in the current version are `NumberGuessingGame` and `GuessControl`. These are the components that you will be converting to be function components with hooks. The existing function components don't need any changes.
 
 If you want to attempt this on your own without a step by step walkthrough first then leave the section below collapsed.
 
-## Step by Step
+### Step by Step
 <details>
 <summary>Click the arrow to expand this section and see step by step instructions to convert to function components with hooks.</summary>
 <h2> Convert <code>GuessControl</code> </h2>
