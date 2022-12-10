@@ -9,6 +9,113 @@ The React application that you will be using is a simple number guessing game. T
 When you are done the application should have all of the same functionality, but the class components should be refactored to be function components that use the `useState` hook to manage their stateful data.
 
 # Instructions
+## Overview
+Classes in JavaScript resemble classes in traditional object-oriented languages, such as Java or C, but with some fundamental differences.
+
+The class syntax in JavaScript is just a new way to use function constructors and prototypal inheritance.  
+
+Components can be written both using a function and a JavaScript class, though functions are much simpler and requires less code than the alternative.
+
+However, both methods are still widely used, especially with older code bases so it’s still important to have an understanding of how to write components using JavaScript classes.
+
+```
+import React from 'react';
+ 
+class MyComponent extends React.Component {
+ 
+  constructor(props) {
+    super(props);
+  }
+ 
+  render() {
+    return (
+      <h1>Welcome!</h1>
+    );
+  }
+};
+ 
+export default MyComponent;
+```
+
+**Note:** You may have see the term “syntactic sugar” used to describe classes. Syntactic sugar refers to a simplified or abstracted way of writing something that makes it easier to write or to understand, but doesn't actually do anything that you couldn't previously do. 
+
+### Stepping through a React Class Component
+
+React.Component is the base class for every class component. It defines a number of methods, lifecycle methods, class properties to use in your class component.
+
+**The Constructor Function**
+
+If you include a constructor in your class, it will run one time when an instance of the class is created. The constructor function is where you will bind event handler functions to the instance of the class and set up the local state for the instance.
+
+After the constructor  and the call to the super function, the constructor has two purposes - iinitialize the component instance's state, and it bind event handler methods to the component instance.
+
+**Initializing Local State**
+
+Each instance of a React component maintains its own state, and the constructor is where you initialize this state. 
+
+If you're going to use props in the constructor, you need to pass it to the superclass's constructor when you call super.
+
+```
+import {Component} from 'react';
+ 
+class MyComponent extends Component {
+ 
+  constructor(props){
+    super(props);
+    this.state = {};
+  }
+  ...
+}
+ 
+export default MyComponent;
+```
+
+### Binding Event Handlers
+
+Event handlers are functions that run in response to events. 
+
+Binding makes the this keyword work. By binding an event handler to the component instance, you make it possible to share the function with other components while maintaining its link to the state of the instance with which it's bound. 
+
+```
+class MyComponent extends React.Component{
+  constructor( props ){
+    super( props );
+    this.message = "hello";
+    this.handleClick = this.handleClick.bind(this);
+  }
+      
+  handleClick(event){
+    console.log(this.message); // 'this' is undefined
+  }
+      
+  render(){
+    return (
+      <button type="button" onClick={this.handleClick}>
+        Click Me
+      </button>
+    );
+  }
+}
+    
+export default MyComponent; 
+```
+
+The ‘this’ keyword in JavaScript points to the object is calling the function. It is how you reference a class’s properties and methods.
+
+However, the ‘this’ keyword’s scope is lost and will be undefined when it is passed as a callback function in the onClick event. The event handler method handleClick is not bound to the class MyComponent anymore. 
+
+To fix this issue, we can use the **bind function** to bind it to MyComponent so it will always run within the context of MyComponent.
+
+An alternative would be to use an **arrow function** instead:
+
+`<button type="button" onClick={(e) => this.handleClick(e)}>`
+
+This works because using an arrow function automatically binds ‘this’ to the enclosing function. 
+
+**Further reading:**
+[FreeCodeCamp - Why We Need to Bind Event Handlers in Class Components in React](https://www.freecodecamp.org/news/this-is-why-we-need-to-bind-event-handlers-in-class-components-in-react-f7ea1a6f93eb/)
+
+## Now put this into action...
 ## Fork the repository
 The first step is to fork the source repository in GitHub and then clone your forked repository to your local development system. There are instructions for forking a repository in GitHub here: https://docs.github.com/en/get-started/quickstart/fork-a-repo
 
