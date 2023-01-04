@@ -191,3 +191,6 @@ With creating using a POST method, the Airtable API requires new record(s) to be
 - [ ] Update the `setToDoList` call to reference the new result format (hint: `result.records`)
 - [ ] Open `src/TodoListItem.js`
 - [ ] Update the todo item title to reference the new object format (hint: `todo.fields.Title`)
+
+### Stretch Goal (OPTIONAL)
+If you'd like to stretch your skills and attempt creating/writing data to AirTable from your app, give it a try!  One thing to note before you attempt: make sure your onAddTodo function has the same data structure as the AirTable data so you don't wind up having data added to the wrong column or get an error as a result of mismatched data.
