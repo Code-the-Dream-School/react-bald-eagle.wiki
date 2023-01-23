@@ -23,7 +23,7 @@ The React Router [documentation site](https://reactrouter.com/en/main/start/tuto
 
      yarn add react-router-dom 
 
-Read documentation: https://reactrouter.com/web/guides/quick-start
+Read documentation: https://reactrouter.com/en/main
 
 ### Setup Router
 - [ ] Open `src/App.js`
