@@ -107,6 +107,8 @@ As your projects grow in size and scope, you will end up returning to make small
 
 Automated testing can help with this. With automated tests, you will write more code to run your original code, ensuring that the original code works as intended. Writing tests can help you develop new functions and can future-proof your existing functions so that they don't break.
 
+![Comparison of Testing Types](https://drive.google.com/drive/folders/1mURM_0RgiufgftPQIMP3I6oya4KROrO0)
+
 #### Test -driven Development (TDD)
 TDD, is a philosophy of first determining what you want your code to do and writing tests that your code will need to pass, and then writing the code.
 
