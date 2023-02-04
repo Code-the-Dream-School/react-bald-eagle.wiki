@@ -21,7 +21,7 @@ When we create a rendered component:
 3. Updates the changed element in the actual DOM if a change has occurred.
 4. This process is called **diffing**.
 
-
+![React Components Diagram](https://github.com/Code-the-Dream-School/common-instructions/blob/main/reactComponentsDiagram.png)
 
 This sounds great, and is great because it speeds up the UI render time. However, this concept can also slow down a very large, complex app because of how intrinsically React re-renders components. 
 
@@ -101,13 +101,15 @@ Many companies use TypeScript with their React applications so it would be a gre
 *** _Performance testing: _Testing how the software performs under different workloads. Load testing, for example, is used to evaluate performance under real-life load conditions.**
 *** **Usability testing: **Validating how well a customer can use a system or web application to complete a task.**
 
+![Testing Pyramid](https://github.com/Code-the-Dream-School/common-instructions/blob/main/testingPyramid.png)
+
 _Writing tests is like buying stocks. You may pay a big price up-front, but you will continue to reap the dividends for a long time. As in finance, the kind of investment you will make—and whether you will make it—depends on when you need the money back._
 
 As your projects grow in size and scope, you will end up returning to make small and large changes to code that you've already written. Often, it is during this process that bugs begin to be introduced.
 
 Automated testing can help with this. With automated tests, you will write more code to run your original code, ensuring that the original code works as intended. Writing tests can help you develop new functions and can future-proof your existing functions so that they don't break.
 
-![Comparison of Testing Types](https://drive.google.com/drive/folders/1mURM_0RgiufgftPQIMP3I6oya4KROrO0)
+![Comparison of Testing Types](https://github.com/Code-the-Dream-School/common-instructions/blob/main/testingComparisonChart.png)
 
 #### Test -driven Development (TDD)
 TDD, is a philosophy of first determining what you want your code to do and writing tests that your code will need to pass, and then writing the code.
