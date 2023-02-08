@@ -179,7 +179,7 @@ Documentation: https://reactjs.org/docs/typechecking-with-proptypes.html
 Repeat the steps above for each of the following components, be sure to use the appropriate key/value pairs depending on the `props` for each:
 
 - [ ]  `InputWithLabel.js`
-- [ ]  `TodoContainer.js` (stretch goal)
+- [ ]  `TodoContainer.js` (stretch goal) if you don't have a `TodoContainer.js`, use `app.js`
 - [ ]  `TodoList.js`
 - [ ]  `TodoListItem.js`
 
